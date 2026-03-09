@@ -1,0 +1,1 @@
+This is a simple project that connects OpenAI API to summarize a webapge  (www.CNN.com), giving the system prompt to make it funny. 
